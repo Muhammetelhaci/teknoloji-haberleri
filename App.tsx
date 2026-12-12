@@ -17,6 +17,10 @@ import {
   View,
 } from 'react-native';
 
+<Text style={{ fontSize: 24, fontWeight: 'bold' }}>
+  BSM447 - Mobil Uygulama Projesi
+</Text>
+
 // Haber listesini çalışma anında Hacker News Algolia API'sinden çeker.
 const API_URL = 'https://hn.algolia.com/api/v1/search?tags=story&query=react';
 // Kaydedilen haberleri telefonda kalıcı tutmak için kullanılan AsyncStorage anahtarı.
